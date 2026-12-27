@@ -21,7 +21,7 @@ Building reliable software systems through deliberate engineering.
 <a href="https://github.com/devmwangi">
   <img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://cto.terraseptsolutions.com/">
+<a href="https://mwangidev.terraseptsolutions.com/">
   <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://terraseptsolutions.com/">
