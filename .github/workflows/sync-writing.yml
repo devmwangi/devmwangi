@@ -1,0 +1,75 @@
+name: Sync Writing from Portfolio RSS
+
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch RSS and update README.md
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          function decodeXml(s) {
+            return s
+              .replace(/&amp;/g, "&")
+              .replace(/&lt;/g, "<")
+              .replace(/&gt;/g, ">")
+              .replace(/&quot;/g, "\"")
+              .replace(/&apos;/g, "\x27");
+          }
+
+          (async () => {
+            const res = await fetch("https://mwangidev.terraseptsolutions.com/feed.xml");
+            if (!res.ok) throw new Error("RSS fetch failed: " + res.status);
+            const xml = await res.text();
+            const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)]
+              .slice(0, 3)
+              .map((m) => {
+                const block = m[1];
+                const title = decodeXml((block.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "").trim();
+                const link = ((block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || "").trim();
+                const pubDate = ((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || "").trim();
+                const dateStr = pubDate ? new Date(pubDate).toISOString().slice(0, 10) : "";
+                return `- **[${title}](${link})** · \`${dateStr}\``;
+              });
+
+            if (items.length === 0) throw new Error("No RSS items found");
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const block = `<!-- WRITING:START -->\n${items.join("\n")}\n<!-- WRITING:END -->`;
+            const updated = readme.replace(/<!-- WRITING:START -->[\s\S]*?<!-- WRITING:END -->/, block);
+            if (updated !== readme) {
+              fs.writeFileSync("README.md", updated, "utf8");
+              console.log("README.md updated with", items.length, "articles.");
+            } else {
+              console.log("No changes to README.md.");
+            }
+          })().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          '
+
+      - name: Commit changes if any
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: sync latest writing from portfolio RSS"
+            git push
+          fi

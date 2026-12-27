@@ -6,13 +6,21 @@
 <div align="center">
 
 <a href="https://mwangidev.terraseptsolutions.com">
-  <img src="./assets/banner.png" alt="Erick Mwangi (Swiz) — Systems engineered for bad networks, strict regulation, and untrusted agents." width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner.png" alt="Erick Mwangi (Swiz) — Systems engineered for bad networks, strict regulation, and untrusted agents." width="100%" />
+  </picture>
 </a>
 
 <br/><br/>
 
 <a href="https://terraseptsolutions.com/">
-  <img src="./assets/terrasept-badge.svg" alt="TerraSept Solutions" height="30" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terrasept-badge.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terrasept-badge-light.svg" />
+    <img src="./assets/terrasept-badge.svg" alt="TerraSept Solutions" height="30" />
+  </picture>
 </a>
 &nbsp;
 <a href="https://mwangidev.terraseptsolutions.com">
@@ -79,7 +87,7 @@ Most software assumes stable 4G, clean inputs, and benign callers. My work targe
         <img src="./assets/terracase.png" alt="TerraCase Registry & Investigation Portal" width="100%" />
       </a>
       <br/><br/>
-      <strong><a href="https://mwangidev.terraseptsolutions.com/work/terracase">TerraCase</a></strong> · <code>194 Passing Tests</code><br/>
+      <strong><a href="https://github.com/devmwangi/t-case">TerraCase</a></strong> · <code>194 Passing Tests</code><br/>
       <sub>8-portal LegalTech platform for the Advocates Complaints Commission of Kenya. Partial unique indexes, 384-dim pgvector RAG (<code>verified: false</code> hold), and LiveKit voice intake.</sub>
       <br/><br/>
       <code>FastAPI</code> <code>Next.js 16</code> <code>PostgreSQL 16</code> <code>pgvector</code> <code>LiveKit</code>
@@ -109,21 +117,46 @@ Most software assumes stable 4G, clean inputs, and benign callers. My work targe
   </tr>
 </table>
 
-> **Additional Systems:** [**ETHOS Framework**](https://mwangidev.terraseptsolutions.com/work/ethos-framework) (WHO-guideline fallback trees + SHAP/LIME) · [**SwizAuth**](https://mwangidev.terraseptsolutions.com/work/swizauth) (Multi-tenant Go auth, RS256 JWT & AES-256-GCM MFA) · [**Timy**](https://mwangidev.terraseptsolutions.com/work/timey) (Conflict-safe university scheduler + Kotlin Room Android)
+> **Additional Systems:** [**ETHOS Framework**](https://mwangidev.terraseptsolutions.com/work/ethos-framework) (WHO-guideline fallback trees + SHAP/LIME) · [**SwizAuth**](https://mwangidev.terraseptsolutions.com/work/swizauth) (Multi-tenant Go auth, RS256 JWT & AES-256-GCM MFA) · [**Timy**](https://github.com/devmwangi/timey) (Conflict-safe university scheduler + [Kotlin Room Android](https://github.com/devmwangi/timey-android))
 
 <br/>
 
-## 03 / Runtime & Protocol Stack
+## 03 / Signature Architecture
+
+<a href="https://mwangidev.terraseptsolutions.com/work">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.png" />
+    <img src="./assets/architecture.png" alt="Untrusted Boundaries -> Deterministic Enforcement -> Storage-Layer Invariants" width="100%" />
+  </picture>
+</a>
+
+<br/>
+
+## 04 / Runtime & Protocol Stack
 
 <div align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,go,ts,py,nextjs,react,postgres,sqlite,redis,docker,linux,kotlin&theme=dark" alt="Core Tech Stack" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,go,ts,py,nextjs,react,postgres,sqlite,redis,docker,linux,kotlin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,go,ts,py,nextjs,react,postgres,sqlite,redis,docker,linux,kotlin&theme=light" />
+      <img src="https://skillicons.dev/icons?i=rust,go,ts,py,nextjs,react,postgres,sqlite,redis,docker,linux,kotlin&theme=dark" alt="Core Tech Stack" />
+    </picture>
   </a>
 </div>
 
 <br/>
 
-## 04 / Recognition & Operating Principles
+## 05 / Recent Writing
+
+<!-- WRITING:START -->
+- **[Architecting Healthcare AI for Low-Resource Rural Clinics in East Africa](https://mwangidev.terraseptsolutions.com/thinking/shipping-healthcare-ai-in-low-resource-clinics)** · `2026-02-10`
+- **[Optimizing Computer Vision Models for Edge Agricultural Diagnostics](https://mwangidev.terraseptsolutions.com/thinking/low-bandwidth-agritech-computer-vision)** · `2026-01-22`
+<!-- WRITING:END -->
+
+<br/>
+
+## 06 / Recognition & Operating Principles
 
 | Award | System | Year |
 | :--- | :--- | :---: |
