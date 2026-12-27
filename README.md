@@ -6,58 +6,61 @@
 <div align="center">
 
 <a href="https://mwangidev.terraseptsolutions.com">
-  <img src="./assets/banner.svg" alt="Erick Mwangi (Swiz) — Systems Architect & CTO, TerraSept Solutions" width="100%" />
+  <img src="./assets/banner.png" alt="Erick Mwangi (Swiz) — Systems engineered for bad networks, strict regulation, and untrusted agents." width="100%" />
 </a>
 
 <br/><br/>
 
-<a href="https://mwangidev.terraseptsolutions.com">
-  <img src="https://img.shields.io/badge/PORTFOLIO-08090A?style=for-the-badge&logo=vercel&logoColor=F7F8F8" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/erick-mwangi-tech/">
-  <img src="https://img.shields.io/badge/LINKEDIN-08090A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
 <a href="https://terraseptsolutions.com/">
-  <img src="https://img.shields.io/badge/TERRASEPT-08090A?style=for-the-badge&logo=lightning&logoColor=4CC38A" alt="TerraSept Solutions"/>
+  <img src="./assets/terrasept-badge.svg" alt="TerraSept Solutions" height="30" />
 </a>
+&nbsp;
+<a href="https://mwangidev.terraseptsolutions.com">
+  <img src="https://img.shields.io/badge/PORTFOLIO-08090A?style=for-the-badge&logo=vercel&logoColor=F7F8F8" alt="Portfolio" height="30"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/erick-mwangi-tech/">
+  <img src="https://img.shields.io/badge/LINKEDIN-08090A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" height="30"/>
+</a>
+&nbsp;
 <a href="https://mwangidev.terraseptsolutions.com/contact">
-  <img src="https://img.shields.io/badge/CONTACT-08090A?style=for-the-badge&logo=minutemailer&logoColor=F7F8F8" alt="Contact"/>
+  <img src="https://img.shields.io/badge/CONTACT-08090A?style=for-the-badge&logo=minutemailer&logoColor=F7F8F8" alt="Contact" height="30"/>
 </a>
 
 </div>
 
 <br/>
 
-## 01 / Engineering Focus
+## 01 / Architectural Scope
 
-I architect **offline-first distributed systems**, **zero-trust AI infrastructure**, and **standards-compliant domain platforms** built to hold up where connectivity and institutional oversight are scarce.
+Most software assumes stable 4G, clean inputs, and benign callers. My work targets the opposite: **zero-trust agentic gateways**, **offline-first clinical and field sync**, and **storage-enforced domain invariants** across East Africa.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>AI Infrastructure &amp; Security</strong><br/>
-      <sub>Zero-trust proxies · CEL policy enforcement · MCP &amp; A2A gateways · OpenTelemetry</sub>
+      <strong>Agentic Security &amp; Gateways</strong><br/>
+      <sub>Deterministic CEL policy enforcement, token/cost budgets, and OpenTelemetry tracing across LLM providers, MCP tools, and A2A handoffs.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Offline-First Systems</strong><br/>
-      <sub>SQLite WAL outboxes · Idempotent sync · Edge INT8 ML · Kotlin Room</sub>
+      <strong>Storage-Layer Invariants</strong><br/>
+      <sub>PostgreSQL 16 partial unique indexes, immutable audit logs, and pgvector RAG pipelines with mandatory human-in-the-loop sign-off.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Backend &amp; Data Architecture</strong><br/>
-      <sub>PostgreSQL 16 + pgvector · Partial unique indexes · Multi-tenant Go &amp; Rust</sub>
+      <strong>Offline-First Synchronization</strong><br/>
+      <sub>Encrypted SQLite WAL outboxes, idempotent reconciliation, and quantized INT8 MobileNetV3 inference on low-cost Android hardware.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Regulated Domains</strong><br/>
-      <sub>HL7 FHIR R4 · Kenya Digital Health Act 2023 · Kenya DPA 2019 · LegalTech</sub>
+      <strong>Regulated Interoperability</strong><br/>
+      <sub>HL7 FHIR R4 clinical mapping (Patient, Encounter, Observation, Immunization) aligned with the Kenya Digital Health Act 2023 &amp; DPA 2019.</sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 02 / Shipped Production Systems
+## 02 / Production Systems
 
 <table>
   <tr>
@@ -67,7 +70,7 @@ I architect **offline-first distributed systems**, **zero-trust AI infrastructur
       </a>
       <br/><br/>
       <strong><a href="https://github.com/devmwangi/t-aegis">T-Aegis</a></strong> · <code>Apache 2.0</code><br/>
-      <sub>Single-binary Rust data plane + Go control plane enforcing CEL policies, spend budgets, and OTel traces across LLM providers, MCP tools, and A2A agents.</sub>
+      <sub>Single-binary Rust data plane (<code>taegis-app</code>) + Go control plane enforcing inline CEL policies and spend caps across 7+ LLM providers, MCP, and A2A.</sub>
       <br/><br/>
       <code>Rust</code> <code>Go</code> <code>SQLite WAL</code> <code>CEL</code> <code>OpenTelemetry</code>
     </td>
@@ -77,7 +80,7 @@ I architect **offline-first distributed systems**, **zero-trust AI infrastructur
       </a>
       <br/><br/>
       <strong><a href="https://mwangidev.terraseptsolutions.com/work/terracase">TerraCase</a></strong> · <code>194 Passing Tests</code><br/>
-      <sub>8-portal LegalTech platform for the Advocates Complaints Commission of Kenya with pgvector RAG, <code>verified: false</code> human review, and LiveKit voice intake.</sub>
+      <sub>8-portal LegalTech platform for the Advocates Complaints Commission of Kenya. Partial unique indexes, 384-dim pgvector RAG (<code>verified: false</code> hold), and LiveKit voice intake.</sub>
       <br/><br/>
       <code>FastAPI</code> <code>Next.js 16</code> <code>PostgreSQL 16</code> <code>pgvector</code> <code>LiveKit</code>
     </td>
@@ -89,7 +92,7 @@ I architect **offline-first distributed systems**, **zero-trust AI infrastructur
       </a>
       <br/><br/>
       <strong><a href="https://mwangidev.terraseptsolutions.com/work/kilimoiq">KilimoIQ</a></strong> · <code>5,000+ Farmers</code><br/>
-      <sub>AgriTech intelligence platform running quantized MobileNetV3 INT8 crop disease scans offline on low-cost Android devices with KAMIS market pricing.</sub>
+      <sub>On-device INT8 MobileNetV3 crop disease diagnostics for zero-signal fields, paired with KAMIS market price ingestion and Swahili/English guidance.</sub>
       <br/><br/>
       <code>Python</code> <code>TensorFlow Lite</code> <code>PostGIS</code> <code>React Native</code>
     </td>
@@ -99,18 +102,18 @@ I architect **offline-first distributed systems**, **zero-trust AI infrastructur
       </a>
       <br/><br/>
       <strong><a href="https://github.com/devmwangi/totoafya">TotoAfya Digital</a></strong> · <code>HL7 FHIR R4</code><br/>
-      <sub>Offline-first maternal &amp; child EHR for rural clinics using encrypted SQLite outboxes and deterministic FHIR R4 resource mapping.</sub>
+      <sub>Offline-first maternal &amp; child EHR for rural clinics using encrypted SQLite outboxes and conflict-safe FHIR R4 resource synchronization.</sub>
       <br/><br/>
       <code>TypeScript</code> <code>HL7 FHIR R4</code> <code>SQLite</code> <code>PostgreSQL</code>
     </td>
   </tr>
 </table>
 
-> **Also shipped:** [**ETHOS Framework**](https://mwangidev.terraseptsolutions.com/work/ethos-framework) (WHO-guideline deterministic AI guardrails + SHAP/LIME) · [**SwizAuth**](https://mwangidev.terraseptsolutions.com/work/swizauth) (Multi-tenant Go auth, RS256 JWT & AES-256-GCM MFA) · [**Timy**](https://mwangidev.terraseptsolutions.com/work/timey) (Conflict-safe university scheduler + Kotlin Room Android)
+> **Additional Systems:** [**ETHOS Framework**](https://mwangidev.terraseptsolutions.com/work/ethos-framework) (WHO-guideline fallback trees + SHAP/LIME) · [**SwizAuth**](https://mwangidev.terraseptsolutions.com/work/swizauth) (Multi-tenant Go auth, RS256 JWT & AES-256-GCM MFA) · [**Timy**](https://mwangidev.terraseptsolutions.com/work/timey) (Conflict-safe university scheduler + Kotlin Room Android)
 
 <br/>
 
-## 03 / Core Stack & Tooling
+## 03 / Runtime & Protocol Stack
 
 <div align="left">
   <a href="https://skillicons.dev">
@@ -120,33 +123,23 @@ I architect **offline-first distributed systems**, **zero-trust AI infrastructur
 
 <br/>
 
-<p>
-  <img src="https://img.shields.io/badge/HL7_FHIR_R4-101216?style=flat-square&logoColor=4CC38A" alt="HL7 FHIR R4"/>
-  <img src="https://img.shields.io/badge/MCP_%26_A2A-101216?style=flat-square" alt="MCP and A2A"/>
-  <img src="https://img.shields.io/badge/pgvector_RAG-101216?style=flat-square" alt="pgvector RAG"/>
-  <img src="https://img.shields.io/badge/OpenTelemetry-101216?style=flat-square&logo=opentelemetry&logoColor=F7F8F8" alt="OpenTelemetry"/>
-  <img src="https://img.shields.io/badge/M--Pesa_Daraja_2.0-101216?style=flat-square" alt="M-Pesa Daraja 2.0"/>
-</p>
+## 04 / Recognition & Operating Principles
 
-<br/>
-
-## 04 / Recognition & Architecture Principles
-
-| Recognition | Project | Year |
+| Award | System | Year |
 | :--- | :--- | :---: |
 | **Best Health Innovation** — WRICC | TotoAfya Digital | `2026` |
 | **Best Agri-Tech Innovation** — WRICC | KilimoIQ | `2026` |
 | **Top Project Overall** — Kisii University Innovation Week | KilimoIQ | `2026` |
 | **National Championship Finalist** — Kenya National AI Coding Championship | QueueLess | `2025` |
 
-- **Invariants at the storage layer.** Enforce uniqueness, state transitions, and idempotency in PostgreSQL/SQLite—not just application handlers.
-- **Offline is a first-class mode.** Queue mutations locally with deterministic reconciliation rather than assuming stable 4G.
-- **Human-in-the-loop for high-stakes AI.** Keep model outputs unverified (`verified: false`) until a qualified reviewer signs off.
+1. **Enforce invariants at the storage layer.** Uniqueness, state transitions, and idempotency belong in PostgreSQL/SQLite constraints—not application handlers alone.
+2. **Design offline as a primary state.** Queue writes locally with deterministic reconciliation instead of assuming uninterrupted connectivity.
+3. **Hold high-stakes AI outputs behind human sign-off.** Model briefings remain `verified: false` and cite source chunks until a domain reviewer approves them.
 
 <br/>
 
 <div align="center">
 
-<sub><strong>Build deliberately. Engineer responsibly.</strong> · <a href="https://mwangidev.terraseptsolutions.com">mwangidev.terraseptsolutions.com</a></sub>
+<sub><strong>Erick Mwangi (Swiz)</strong> · Kisii &amp; Nairobi, Kenya · <a href="https://mwangidev.terraseptsolutions.com">mwangidev.terraseptsolutions.com</a></sub>
 
 </div>
