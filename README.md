@@ -35,13 +35,23 @@
   <img src="https://img.shields.io/badge/CONTACT-08090A?style=for-the-badge&logo=minutemailer&logoColor=F7F8F8" alt="Contact" height="30"/>
 </a>
 
+<br/><br/>
+
+```bash
+curl -sL mwangidev.terraseptsolutions.com/cli
+```
+
 </div>
 
 <br/>
 
-## 01 / Architectural Scope
+## 01 / Architectural Scope &amp; Active Focus
 
 Most software assumes stable 4G, clean inputs, and benign callers. My work targets the opposite: **zero-trust agentic gateways**, **offline-first clinical and field sync**, and **storage-enforced domain invariants** across East Africa.
+
+- **Building:** [T-Aegis](https://github.com/devmwangi/t-aegis) — zero-trust Rust/Go proxy &amp; CEL policy engine for LLM, MCP, and A2A traffic.
+- **Hardening:** [TerraCase](https://github.com/devmwangi/t-case) &amp; [TotoAfya](https://github.com/devmwangi/totoafya) — storage-layer invariants and offline-first FHIR R4 sync.
+- **Documenting:** [Living Architecture Decision Records (ADRs)](https://mwangidev.terraseptsolutions.com/decisions) — trade-offs, rejected options, and accepted debt.
 
 <table>
   <tr>
@@ -144,6 +154,12 @@ Most software assumes stable 4G, clean inputs, and benign callers. My work targe
     </picture>
   </a>
 </div>
+
+<br/>
+
+- **Languages &amp; Runtimes:** `Rust` · `Go` · `TypeScript` · `Python` · `Kotlin` · `SQL`
+- **Storage &amp; Infra:** `PostgreSQL 16` · `pgvector` · `SQLite WAL` · `Redis 7` · `Docker` · `Linux`
+- **Protocols &amp; Standards:** `HL7 FHIR R4` · `MCP` · `A2A` · `CEL` · `OpenTelemetry` · `M-Pesa Daraja 2.0`
 
 <br/>
 
