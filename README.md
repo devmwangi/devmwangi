@@ -38,7 +38,7 @@
 <br/><br/>
 
 ```bash
-curl -sL mwangidev.terraseptsolutions.com/cli
+npx devmwangi   # or: curl -sL mwangidev.terraseptsolutions.com/cli
 ```
 
 </div>
