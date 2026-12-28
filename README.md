@@ -166,8 +166,9 @@ Most software assumes stable 4G, clean inputs, and benign callers. My work targe
 ## 05 / Recent Writing
 
 <!-- WRITING:START -->
+- **[Zero-Trust Gateways for MCP Tools & A2A Agents](https://mwangidev.terraseptsolutions.com/thinking/zero-trust-gateways-for-mcp-and-a2a-agents)** · `2026-04-12`
+- **[Enforcing LegalTech Workflow Invariants in PostgreSQL](https://mwangidev.terraseptsolutions.com/thinking/storage-layer-invariants-in-legaltech)** · `2026-03-08`
 - **[Architecting Healthcare AI for Low-Resource Rural Clinics in East Africa](https://mwangidev.terraseptsolutions.com/thinking/shipping-healthcare-ai-in-low-resource-clinics)** · `2026-02-10`
-- **[Optimizing Computer Vision Models for Edge Agricultural Diagnostics](https://mwangidev.terraseptsolutions.com/thinking/low-bandwidth-agritech-computer-vision)** · `2026-01-22`
 <!-- WRITING:END -->
 
 <br/>
